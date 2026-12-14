@@ -1,6 +1,6 @@
 Nuitka==4.1.1
 patchelf==0.19.1.0
 PySide6-Addons==6.12.0
-PySide6-Essentials==6.12.0
+PySide6-Essentials==6.12.1
 QtAwesome==1.4.2
 shiboken6==6.12.0
